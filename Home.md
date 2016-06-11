@@ -79,7 +79,7 @@ In AndroidManifest.xml, add to any acitivity:
     android:theme="@style/AppTheme.NoActionBar"
 
 
-### XOR ciphher
+### XOR cipher
 
 * XOR cipher - Wikipedia, the free encyclopedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/XOR_cipher))
 * c - How to decrypt simple XOR encryption - Stack Overflow ([stackoverflow.com](http://stackoverflow.com/questions/20579363/how-to-decrypt-simple-xor-encryption))
