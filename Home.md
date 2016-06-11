@@ -1,5 +1,31 @@
 ## Resources
 
+### Material Design Colors
+
+* Material Design Color Palette Generator - Material Palette ([www.materialpalette.com](http://www.materialpalette.com/))
+
+### Material Design Icon
+
+* Icons - Style - Google design guidelines ([material.google.com](https://material.google.com/style/icons.html))
+* Supporting Different Densities | Android Developers ([developer.android.com](https://developer.android.com/training/multiscreen/screendensities.html))
+* Icon Design Guidelines | Android Developers ([developer.android.com](https://developer.android.com/guide/practices/ui_guidelines/icon_design.html))
+* Launcher Icons | Android Developers ([developer.android.com](https://developer.android.com/guide/practices/ui_guidelines/icon_design_launcher.html))
+* Material Design Icon Tutorial - YouTube ([www.youtube.com](https://www.youtube.com/watch?v=ZoRE9bv1mcc))
+* What Google missed in their guidelines for Material Design iconography — Design, Code and Prototyping ([stories.uplabs.com](https://stories.uplabs.com/what-google-missed-in-their-guidelines-for-material-design-iconography-daf9f88000ec#.lclplcb2t))
+
+#### Sizes
+
+Density | Icon size (px)
+--------|----------
+ldp     | 36 x 36
+mdpi    | 48 x 48
+hdpi    | 72 x 72
+xhdpi   | 96 x 96
+xxhdpi  | 144 x 144
+xxxhdpi | 192 x 192
+
+Google Play: 512 x 512 px 
+
 ### Cards
 
 * Creating Lists and Cards | Android Developers ([developer.android.com](https://developer.android.com/training/material/lists-cards.html))
