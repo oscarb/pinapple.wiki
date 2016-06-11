@@ -1,5 +1,23 @@
 ## Resources
 
+### Cards
+
+* Creating Lists and Cards | Android Developers ([developer.android.com](https://developer.android.com/training/material/lists-cards.html))
+
+### Vector graphics
+
+* Android SVG to VectorDrawable ([inloop.github.io](http://inloop.github.io/svg2android/))
+* Add Multi-Density Vector Graphics | Android Studio ([developer.android.com](https://developer.android.com/studio/write/vector-asset-studio.html))
+* Working with Drawables | Android Developers ([developer.android.com](https://developer.android.com/training/material/drawables.html#VectorDrawables))
+
+### RecyclerView
+
+* Using the RecyclerView | CodePath Android Cliffnotes ([guides.codepath.com](https://guides.codepath.com/android/Using-the-RecyclerView))
+
+#### RecyclerView Margins
+
+* android - How to add dividers and spaces between items in RecyclerView? - Stack Overflow ([stackoverflow.com](http://stackoverflow.com/questions/24618829/how-to-add-dividers-and-spaces-between-items-in-recyclerview/27037230#27037230))
+
 ### Controlling the back stack
 
 Remove MainActivity from the back stack to avoid "Logging in" to previously entered passcodes.
