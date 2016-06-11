@@ -8,6 +8,11 @@ In AndroidManifest.xml, add `android:noHistory="true"` for the MainActivity
 
 However this makes the PasscodeActivity starting to stack up on itself. Fixed by adding ` android:launchMode="singleTop"` to the AndroidManifest.xml
 
+### Dialogs
+
+* Dialogs | Android Developers ([developer.android.com](https://developer.android.com/guide/topics/ui/dialogs.html))
+* Dialogs - Components - Google design guidelines ([material.google.com](https://material.google.com/components/dialogs.html))
+
 ### Persisting data with SQLite and ActiveAndroid
 
 * Persisting Data to the Device | CodePath Android Cliffnotes ([guides.codepath.com](https://guides.codepath.com/android/Persisting-Data-to-the-Device#object-relational-mappers))
