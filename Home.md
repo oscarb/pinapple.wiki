@@ -8,6 +8,14 @@ In AndroidManifest.xml, add `android:noHistory="true"` for the MainActivity
 
 However this makes the PasscodeActivity starting to stack up on itself. Fixed by adding ` android:launchMode="singleTop"` to the AndroidManifest.xml
 
+### Floating labels and user input errors
+
+* Android Floating Labels ([www.materialdoc.com](http://www.materialdoc.com/floating-label/))
+* Text fields - Components - Google design guidelines ([material.google.com](https://material.google.com/components/text-fields.html#text-fields-floating-labels))
+* Android Material Error Labels ([www.materialdoc.com](http://www.materialdoc.com/user-input-errors/))
+* Errors - Patterns - Google design guidelines ([material.google.com](https://material.google.com/patterns/errors.html#errors-user-input-errors))
+
+
 ### Dialogs
 
 * Dialogs | Android Developers ([developer.android.com](https://developer.android.com/guide/topics/ui/dialogs.html))
