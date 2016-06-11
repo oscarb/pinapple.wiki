@@ -34,6 +34,14 @@ In AndroidManifest.xml, add to any acitivity:
 
     android:theme="@style/AppTheme.NoActionBar"
 
+
+### XOR ciphher
+
+* XOR cipher - Wikipedia, the free encyclopedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/XOR_cipher))
+* c - How to decrypt simple XOR encryption - Stack Overflow ([stackoverflow.com](http://stackoverflow.com/questions/20579363/how-to-decrypt-simple-xor-encryption))
+* security - What's wrong with XOR encryption? - Stack Overflow ([stackoverflow.com](http://stackoverflow.com/questions/1135186/whats-wrong-with-xor-encryption))
+* encryption - Why is XOR used on Cryptography? - Stack Overflow ([stackoverflow.com](http://stackoverflow.com/questions/1379952/why-is-xor-used-on-cryptography))
+
 ### Uncategorized
 
 * Add Multi-Density Images with SVGs | Android Studio ([developer.android.com](https://developer.android.com/studio/write/vector-asset-studio.html))
