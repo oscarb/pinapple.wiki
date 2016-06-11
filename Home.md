@@ -8,6 +8,19 @@ In AndroidManifest.xml, add `android:noHistory="true"` for the MainActivity
 
 However this makes the PasscodeActivity starting to stack up on itself. Fixed by adding ` android:launchMode="singleTop"` to the AndroidManifest.xml
 
+### Persisting data with SQLite and ActiveAndroid
+
+* Persisting Data to the Device | CodePath Android Cliffnotes ([guides.codepath.com](https://guides.codepath.com/android/Persisting-Data-to-the-Device#object-relational-mappers))
+* ActiveAndroid Guide | CodePath Android Cliffnotes ([guides.codepath.com](https://guides.codepath.com/android/ActiveAndroid-Guide))
+* Getting started · pardom/ActiveAndroid Wiki ([github.com](https://github.com/pardom/ActiveAndroid/wiki/Getting-started))
+
+
+### Activity without Action Bar
+
+In AndroidManifest.xml, add to any acitivity:
+
+    android:theme="@style/AppTheme.NoActionBar"
+
 ### Uncategorized
 
 * Add Multi-Density Images with SVGs | Android Studio ([developer.android.com](https://developer.android.com/studio/write/vector-asset-studio.html))
